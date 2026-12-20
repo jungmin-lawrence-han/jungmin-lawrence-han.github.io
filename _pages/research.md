@@ -29,10 +29,10 @@ _Why does the public resist reconciliation with foreign adversaries?_ Despite re
 
 A second strand of my research examines _how foreign intervention reshapes conflict dynamics, political institutions, and public attitudes during civil wars_. This work extends my broader interest in the domestic consequences of international politics by asking how the identity and behavior of external actors affect bargaining among armed groups, rebel governance, and public support for intervention. 
 
-* **Han, Jungmin** and Hyunjung Park. "[Democratic Imprints from Abroad: How External Support from Democracies Promotes Rebel Election in Civil Wars](https://osf.io/preprints/socarxiv/vzbhe_v2)." _**Accepted** at International Interactions_. 
+* **Han, Jungmin** and Hyunjung Park. "[Democratic Imprints from Abroad: How External Support from Democracies Promotes Rebel Election in Civil Wars](https://osf.io/preprints/socarxiv/vzbhe_v2)." Accepted at _International Interactions_. 
 
   * **Han, Jungmin** and Merve Keskin. "[The Dynamics of Competitive Intervention: Multiplicity, Rivalry, and Civil
-War Duration](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6809363)." _**R&R** at Security Studies_. 
+War Duration](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6809363)." Conditionally Accepted at _Security Studies_. 
 
   * **Han, Jungmin** and Hyunjung Park. "[State Atrocities, Rebel Governance, and Public Opinion on Humanitarian Intervention](https://osf.io/preprints/socarxiv/q7n5j_v4)." _Under Review_.
   
@@ -43,7 +43,7 @@ War Duration](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6809363)." _**
 
 Reflecting my broader interests in political behavior, democracy, and computational text analysis, I also develop a research agenda on _how digital environments shape democratic representation and public discourse on foreign affairs_. Across these projects, I examine how online platforms and media systems structure political visibility, exposure, and interpretation, with consequences for both democratic participation and foreign-policy attitudes.
 
-  * **Han, Jungmin**, Müge Finkel, Steven Finkel, Fırat Duruşan, and Erdem Yörük (2026). "[Online Gendered Violence and Visibility in Electoral Autocracies: Evidence from Multi-level Elections in Türkiye](https://doi.org/10.1017/S1475676526101650)." **FirstView** at _European Journal of Political Research_.
+  * **Han, Jungmin**, Müge Finkel, Steven Finkel, Fırat Duruşan, and Erdem Yörük (2026). "[Online Gendered Violence and Visibility in Electoral Autocracies: Evidence from Multi-level Elections in Türkiye](https://doi.org/10.1017/S1475676526101650)." FirstView at _European Journal of Political Research_.
 
   * da Silva, Lucas and **Jungmin Han**. "[Which World Gets Covered? Media Ideology and the Geography of Foreign News](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7211478)."  **R&R** at _Political Communication_.
     
