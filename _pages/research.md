@@ -31,7 +31,7 @@ A second strand of my research examines _how foreign intervention reshapes confl
 
 * **Han, Jungmin** and Hyunjung Park. "[Democratic Imprints from Abroad: How External Support from Democracies Promotes Rebel Election in Civil Wars](https://osf.io/preprints/socarxiv/vzbhe_v2)." Accepted at _International Interactions_. 
 
-  * **Han, Jungmin** and Merve Keskin. "[The Dynamics of Competitive Intervention: Multiplicity, Rivalry, and Civil
+  * **Han, Jungmin** and Merve Keskin. "[Competitive Intervention, Rivalry, and Civil
 War Duration](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6809363)." Conditionally Accepted at _Security Studies_. 
 
   * **Han, Jungmin** and Hyunjung Park. "[State Atrocities, Rebel Governance, and Public Opinion on Humanitarian Intervention](https://osf.io/preprints/socarxiv/q7n5j_v4)." _Under Review_.
